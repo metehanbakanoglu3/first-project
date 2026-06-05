@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Zihinsel Sağlık</title>
+  <link href="css/bootstrap-4.4.1.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Roboto, sans-serif;
+      background-color: #f8f9fa;
+      color: #333;
+      padding-top: 70px;
+    }
+
+    .arkaplan-fotografi {
+      background-image: url('arkaplan.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 200px;
+      margin-bottom: -40px;
+    }
+
+    #container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    h1, h2 {
+      color: #2a3f5f;
+      font-family: 'Georgia', serif;
+    }
+
+    .section {
+      margin-bottom: 30px;
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.7;
+      font-family: 'Verdana', sans-serif;
+    }
+
+    .card {
+      border: none;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    .card-body {
+      padding: 24px;
+    }
+
+    a.nav-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ✅ NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <a class="navbar-brand" href="kişiselgelişim.html">Ana Sayfa</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item">
+        <a class="nav-link" href="kişiselgelişim.html">Ana Sayfa</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="vücutgeliştirme.html">Vücut Geliştirme</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="zihinselsaglik.html">Zihinsel Sağlık</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="stilonerileri.html">Tarz Önerileri</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+
+  <!-- ✅ ARKAPLAN -->
+  <div class="arkaplan-fotografi"></div>
+
+  <!-- ✅ İÇERİK -->
+  <div id="container">
+    <div class="text-center mb-4">
+      <h1>Zihinsel Sağlık</h1>
+      <p class="lead">Sakin bir zihin, güçlü bir yaşamın temelidir.</p>
+    </div>
+
+    <!-- 📌 Zihinsel Sağlığın Önemi -->
+    <div class="card section">
+      <div class="card-body">
+        <h2>Zihinsel Sağlığın Önemi</h2>
+        <p>Zihinsel sağlık, sadece stresle başa çıkmak değil; aynı zamanda düşünme biçimini geliştirmek, duyguları yönetmek ve hayatın zorluklarına karşı direnç kazanmak demektir. Fiziksel gücün kadar, ruhsal dayanıklılığın da seni ayakta tutar. Günlük yaşamın karmaşasında zihinsel dengeyi korumak, başarı ve huzur için vazgeçilmezdir.</p>
+      </div>
+    </div>
+
+    <!-- 📌 Dopamin Detoksu -->
+    <div class="card section">
+      <div class="card-body">
+        <h2>Dopamin Detoksu</h2>
+        <p>Modern çağın görünmeyen bağımlılıkları arasında yer alan sosyal medya, hızlı içerikler ve ani ödül sistemleri, beynin dopamin dengesini bozar. <strong>Dopamin detoksu</strong>, bu alışkanlıklardan kısa süreli uzaklaşarak odaklanma yeteneğini artırmayı ve gerçek hayattan keyif almayı yeniden öğrenmeni sağlar.</p>
+        <p>Günde birkaç saat ekranlardan uzak kalmak, sıkıcı anlara tahammül etmeyi ve uzun vadeli hedeflere yönelmeyi kolaylaştırır. Bu pratik, üretkenliğini ve zihinsel berraklığını büyük ölçüde artırabilir.</p>
+      </div>
+    </div>
+
+    <!-- 📌 Meditasyon -->
+    <div class="card section">
+      <div class="card-body">
+        <h2>Meditasyon</h2>
+        <p>Meditasyon, zihni geçmişin yükünden ve geleceğin endişesinden arındırarak şimdiki ana odaklanmanı sağlar. Her gün sadece 10 dakikalık bir uygulama bile, kaygıyı azaltır, uyku kalitesini artırır ve karar verme becerilerini geliştirir.</p>
+        <p>Başlamak için sessiz bir ortamda oturman ve sadece nefesine odaklanman yeterlidir. Düşüncelerin dağılırsa, nazikçe tekrar nefese dön. Bu farkındalık pratiği zamanla iç huzuru kalıcı hale getirir.</p>
+      </div>
+    </div>
+
+    <!-- 📌 Kapanış -->
+	      <!-- 📌 Bugün Nasıl Hissediyorsun? Formu -->
+    <div class="card section">
+      <div class="card-body">
+        <h2 class="text-center">Bugün Nasıl Hissediyorsun?</h2>
+        <form>
+          <div class="form-group">
+            <label for="duygu">Duygularını seç:</label>
+            <select class="form-control" id="duygu" name="duygu">
+              <option value="">-- Lütfen birini seçin --</option>
+              <option>Mutlu</option>
+              <option>Stresli</option>
+              <option>Motivasyonsuz</option>
+              <option>Huzurlu</option>
+              <option>Kaygılı</option>
+              <option>Odaklanmış</option>
+              <option>Yorgun</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="notlar">Dilersen düşüncelerini yaz:</label>
+            <textarea class="form-control" id="notlar" rows="4" placeholder="Bugün seni ne etkiledi?"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Gönder</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="section text-center">
+      <p><strong>Zihinsel sağlık</strong>, fiziksel gücün görünmeyen tamamlayıcısıdır. Unutma: Sağlam bir zihin, sağlam bir bedenle birleştiğinde gerçek potansiyelini ortaya çıkarırsın.</p>
+    </div>
+  </div>
+
+  <!-- ✅ SCRIPT DOSYALARI -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap-4.4.1.js"></script>
+
+</body>
+</html>

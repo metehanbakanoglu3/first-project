@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Stil Önerileri</title>
+  <link href="css/bootstrap-4.4.1.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      padding-top: 70px;
+    }
+
+    .hero {
+      background: url('stil-banner.jpg') no-repeat center center;
+      background-size: cover;
+      height: 250px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+		color: black !important;
+    text-shadow: none;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .style-box {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .style-box h3 {
+      color: #2a3f5f;
+      margin-bottom: 10px;
+    }
+
+    .style-box p {
+      font-size: 0.95rem;
+    }
+
+    .form-section {
+      background: #e9ecef;
+      padding: 25px;
+      border-radius: 10px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ✅ Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <a class="navbar-brand" href="kişiselgelişim.html">Ana Sayfa</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item">
+        <a class="nav-link" href="kişiselgelişim.html">Ana Sayfa</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="vücutgeliştirme.html">Vücut Geliştirme</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="zihinselsaglik.html">Zihinsel Sağlık</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="stilonerileri.html">Tarz Önerileri</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+
+  <!-- ✅ Banner -->
+  <div class="hero">
+    <h1>Erkek Stil Önerileri</h1>
+  </div>
+
+  <!-- ✅ İçerik -->
+  <div class="container">
+    <p class="text-muted">Stil, sadece kıyafetlerden ibaret değildir. Kendini dışa yansıttığın bir dildir. İşte 2025'te öne çıkan bazı erkek tarzları:</p>
+
+    <div class="style-box">
+      <h3>🖤 Minimalist and Smart Casual</h3>
+      <p>Temiz çizgiler, sade renkler ve kaliteli kumaşlar... Gömlek-pantolon kombinleri, basic tişörtler ve sade sneakerlarla hem şık hem rahat görünüm yakalayabilirsin.</p>
+    </div>
+
+    <div class="style-box">
+      <h3>🏙 Urban Street Style</h3>
+      <p>Oversize tişörtler, cargo pantolonlar, sneakerlar ve şapka gibi aksesuarlarla özgüvenli ve enerjik bir tarz. Günlük hayatta rahatça kullanılabilir.</p>
+    </div>
+
+    <div class="style-box">
+      <h3>💼 Old Money Stili</h3>
+      <p>Asaletin sade ama sofistike dışa vurumu. "Zenginlik bağırmaz, fısıldar" anlayışına sahip bu stil; bej, lacivert, zeytin yeşili gibi nötr tonlarla; kaliteli blazer ceketler, polo yaka tişörtler, Oxford gömlekler ve loafer ayakkabılarla karakterize edilir. Genellikle gösterişten uzak, sade ve elit bir duruşu yansıtır.</p>
+    </div>
+
+    <!-- ✅ Kullanıcı Formu -->
+    <div class="form-section">
+      <h4 class="text-center">Senin Tarzın Nasıl?</h4>
+      <form>
+        <div class="form-group">
+          <label for="stilSecimi">En çok hangi tarz sana yakın geliyor?</label>
+          <select class="form-control" id="stilSecimi">
+            <option>-- Seçiniz --</option>
+            <option>Minimalist and Smart Casual</option>
+            <option>Urban Street Style</option>
+            <option>Old Money</option>
+            <option>Kendime ait özgün bir stilim var</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="yorum">Dilersen kendi stilini tarif et:</label>
+          <textarea class="form-control" id="yorum" rows="4" placeholder="Tarzını, ilham kaynaklarını veya kombin tercihini yazabilirsin."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Gönder</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- ✅ Script -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap-4.4.1.js"></script>
+
+</body>
+</html>
